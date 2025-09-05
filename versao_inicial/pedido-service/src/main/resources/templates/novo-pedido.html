@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Novo Pedido - Versão Inicial</title></head>
+<body>
+<h1>Novo Pedido (inicial, acoplado)</h1>
+<form method="post" th:action="@{/pedidos}">
+    <label>Usuário ID: <input type="number" name="usuarioId" value="1"/></label><br/>
+    <label>Valor (R$): <input type="number" step="0.01" name="valor" value="49.90"/></label><br/>
+    <button type="submit">Criar Pedido</button>
+</form>
+<div th:if="${mensagem}" th:text="${mensagem}"></div>
+</body>
+</html>
