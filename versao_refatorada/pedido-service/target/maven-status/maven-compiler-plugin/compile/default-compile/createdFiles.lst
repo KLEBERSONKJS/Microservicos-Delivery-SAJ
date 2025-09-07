@@ -1,0 +1,10 @@
+br\ifba\saj\pedido\app\PedidoService.class
+br\ifba\saj\pedido\web\ResilientPedidoController.class
+br\ifba\saj\pedido\adapters\PagamentoHttpClient.class
+br\ifba\saj\pedido\PedidoServiceApplication.class
+br\ifba\saj\pedido\adapters\UsuarioHttpClient.class
+br\ifba\saj\pedido\web\PedidoController.class
+br\ifba\saj\pedido\ports\UsuarioClient.class
+br\ifba\saj\pedido\ports\PagamentoClient.class
+br\ifba\saj\pedido\app\ResilientPedidoService.class
+br\ifba\saj\pedido\core\Pedido.class

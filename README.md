@@ -1,6 +1,6 @@
 # Microservices de Delivery — SAJ
 
-Sistema simples de delivery com 3 microservices, desenvolvido com **Spring Boot**, **Thymeleaf** e **Java 21**.
+Sistema de delivery com 3 microservices, desenvolvido com **Spring Boot**, **Thymeleaf** e **Java 21**.
 
 ## Serviços
 

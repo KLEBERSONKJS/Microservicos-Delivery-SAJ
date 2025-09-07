@@ -1,0 +1,10 @@
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\adapters\PagamentoHttpClient.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\adapters\UsuarioHttpClient.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\app\PedidoService.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\app\ResilientPedidoService.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\core\Pedido.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\PedidoServiceApplication.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\ports\PagamentoClient.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\ports\UsuarioClient.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\web\PedidoController.java
+C:\Users\klebb\Downloads\Microservicos-Delivery-SAJ\versao_refatorada\pedido-service\src\main\java\br\ifba\saj\pedido\web\ResilientPedidoController.java

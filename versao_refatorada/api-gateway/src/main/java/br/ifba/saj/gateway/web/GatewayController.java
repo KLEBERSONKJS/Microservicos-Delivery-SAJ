@@ -20,7 +20,7 @@ public class GatewayController {
 
     @GetMapping("/pedidos/novo")
     public ResponseEntity<String> novoForm() {
-        // Proxy simples do HTML do pedido (demonstração)
+        // Proxy do HTML do pedido (demonstração)
         return http.getForEntity(pedidoRoute + "/pedidos/novo", String.class);
     }
 

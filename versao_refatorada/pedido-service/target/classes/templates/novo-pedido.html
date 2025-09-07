@@ -3,7 +3,7 @@
 <head><title>Novo Pedido - Versão Inicial</title></head>
 <body>
 <h1>Novo Pedido (refatorado, resiliente)</h1>
-<form method="post" th:action="@{/pedidos}">
+<form method="post" th:action="@{/api/pedidos}">
     <label>Usuário ID: <input type="number" name="usuarioId" value="1"/></label><br/>
     <label>Valor (R$): <input type="number" step="0.01" name="valor" value="49.90"/></label><br/>
     <button type="submit">Criar Pedido</button>
